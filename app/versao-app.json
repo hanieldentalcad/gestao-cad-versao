@@ -1,6 +1,6 @@
 {
-  "versao": "1.9.0",
+  "versao": "1.9.1",
   "url": "https://raw.githubusercontent.com/hanieldentalcad/gestao-cad-versao/main/app/Gestao-de-CAD-Instalador.exe",
-  "sha256": "b1ab4d1b75213a315284af140428cdc0632db548c220db3847cc5d5ce7167bb7",
-  "novidades": "Versão 3.8: pagamento único vitalício, com todas as atualizações incluídas. Seus dados e sua licença continuam iguais."
+  "sha256": "f5dd92ff4b67c3e162299463bd0857fda6d66da49259710f15a282485383cf0f",
+  "novidades": "Correção: os campos voltam a aceitar digitação logo depois das janelinhas de confirmação. Seus dados e sua licença continuam iguais."
 }
