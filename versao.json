@@ -1,10 +1,11 @@
 {
-  "build": 309,
-  "versao": "3.9",
-  "lancada": "2026-11-30",
+  "build": 310,
+  "versao": "3.10",
+  "lancada": "2026-12-01",
   "fimNavegador": "2026-11-07T16:18:00-03:00",
   "novidades": [
-    "Correção: deixando o sistema aberto de um dia para o outro, a data, o período \"Mês\", os prazos e a saudação agora se atualizam sozinhos",
+    "Novo: Relatório do terceirizado — em Financeiro → Terceirização, cada terceirizado tem o botão \"Relatório\" com os casos do período, o que já foi pago e o que falta pagar",
+    "Salve em PDF, baixe a planilha do Excel ou envie o resumo direto no WhatsApp do terceirizado (o valor que você cobra do cliente não aparece)",
     "Seus dados: nada muda na forma como ficam salvos"
   ]
 }
